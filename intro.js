@@ -1,0 +1,11 @@
+console.log("Mubara");
+var a = 2;
+var b = 4;
+console.log("Sum is ".concat(a + b));
+console.log("Sum is", a + b);
+console.log("Difference is ".concat(b - a));
+console.log("Difference is", b - a);
+console.log("Product is".concat(a * b));
+console.log("Product is", a * b);
+console.log("Quotient is ".concat(b / a));
+console.log("Quotient is", b / a);
